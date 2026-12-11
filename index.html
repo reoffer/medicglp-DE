@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="description" content="Der Wahnsinns-Deal">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Der Wahnsinns-Deal: jeder in der Jury von „Die Höhle“ unterstützt dieses Produkt!</title>
+    <link rel="stylesheet" type="text/css" href="static/abcfonts.css">
+    <link rel="stylesheet" type="text/css" href="static/abc.css">
+    <script src="static/jquery-3.5.1.min.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+
+    <style>
+        body {
+            padding-bottom: 96px;
+        }
+
+        /* 隐藏空的警告提示条及可能出现的感叹号图标 */
+        .module.m-message.module-static.row,
+        .module.m-message.module-static.row::before,
+        .module.m-message.module-static.row::after,
+        .m-message-alert-icon,
+        .abc-icon-alert,
+        .abc-icon-close {
+            display: none !important;
+            content: none !important;
+        }
+
+        .m-blog_detail-body img {
+            border-radius: 1rem;
+        }
+
+        .mk-pic {
+            float: left;
+            max-width: 12rem;
+            text-align: center;
+            margin: 0 4rem;
+        }
+
+        @media screen and (max-width: 768px) {
+            .mk-pic {
+                float: none;
+                max-width: 12rem;
+                text-align: center;
+                margin: 0 auto 1rem;
+            }
+        }
+
+        #countdown {
+            padding: 15px;
+        }
+
+        #countdown span {
+            display: inline-block;
+            margin-right: 15px;
+            font-size: 18px;
+        }
+
+        div#facebook-comments {
+            font-family: lucida grande, tahoma, verdana, arial, sans-serif !important;
+            font-size: 11px !important;
+            color: #333 !important;
+            line-height: 1.28 !important;
+            margin: 15px 0;
+            background: white;
+        }
+
+        div#facebook-comments p {
+            font-family: lucida grande, tahoma, verdana, arial, sans-serif !important;
+            font-size: 11px !important;
+            color: #333 !important;
+            line-height: 1.28 !important;
+        }
+
+        div#facebook-comments a {
+            color: #3b5998;
+        }
+
+        div#facebook-comments i {
+            display: inline-block;
+        }
+
+        div#facebook-comments i.thumbs-up {
+            background-position: -33px -170px;
+            width: 15px;
+            height: 13px;
+        }
+
+        div#facebook-comments i.logo {
+            background-position: 0 -187px;
+            height: 14px;
+            width: 14px;
+        }
+
+        div#facebook-comments a.facebook-comments-footer {
+            color: grey;
+            font-size: 9px;
+            padding-top: 5px;
+            display: block;
+            margin-top: 5px;
+        }
+
+        div#facebook-comments a.facebook-comments-footer i {
+            float: left;
+            margin-right: 5px;
+        }
+
+        div#facebook-comments div.facebook-comments-top {
+            padding: 9px 0 7px;
+            border-bottom: 1px solid #ccc;
+            border-top: 1px solid #ccc;
+            font-weight: 700;
+        }
+
+        div#facebook-comments div.facebook-comments-top a {
+            float: right;
+        }
+
+        div#facebook-comments div.facebook-comment {
+            padding-top: 15px;
+            border-bottom: 1px solid #e2e2e2;
+        }
+
+        div#facebook-comments div.facebook-comment div.facebook-comment-image {
+            float: left;
+            background-color: #ededed;
+            margin-bottom: 8px;
+            margin-right: 11px;
+        }
+
+        div#facebook-comments div.facebook-comment div.facebook-comment-post {
+            display: table-cell;
+            vertical-align: top;
+            width: 10000px;
+        }
+
+        div#facebook-comments div.facebook-comment span.facebook-comment-author {
+            font-weight: 700;
+            color: #3b5998;
+        }
+
+        div#facebook-comments div.facebook-comment p.facebook-comment-bottom {
+            color: #3b5998;
+            margin-bottom: 5px;
+        }
+
+        div#facebook-comments div.facebook-comment div.neos-contentcollection {
+            margin-left: 60px;
+        }
+
+        div#facebook-comments div.facebook-comment div.neos-contentcollection div.facebook-comment {
+            border-bottom: 0;
+            border-top: 1px solid #e2e2e2;
+            padding: 15px 0 0;
+        }
+
+        .m-favoritelistbutton .button i {
+            background-color: rgb(33, 125, 141);
+        }
+
+        .m-favoritelistbutton .button:hover i {
+            background-color: rgba(33, 125, 141, 0.6);
+        }
+
+        .m-key-information-box.sticky,
+        .m-key-information-box.legacy,
+        .m-key-information-box.non-home,
+        .m-key-information-box .header {
+            background-color: rgb(23, 63, 85);
+        }
+
+        .mt-20 {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: black;
+        }
+
+        .txt-und a {
+            text-decoration: underline;
+        }
+
+        .mobile-header {
+            display: none !important;
+        }
+
+        .desktop-header {
+            display: block !important;
+        }
+
+        /* 底部固定悬浮条样式（浅白质感 + 红粉主按钮 + 留足底部空间） */
+        .sticky-bottom-bar {
+            position: fixed !important;
+            bottom: 0 !important;
+            left: 0 !important;
+            width: 100% !important;
+            background: rgba(255, 255, 255, 0.98) !important;
+            backdrop-filter: blur(10px);
+            border-top: 1px solid #e5e7eb;
+            box-shadow: 0 -6px 24px rgba(15, 23, 42, 0.12);
+            z-index: 2147483647 !important;
+            padding: 10px 18px;
+            color: #111827;
+            transform: translateY(100%);
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: transform 0.28s ease, opacity 0.28s ease, visibility 0.28s ease;
+        }
+
+        .sticky-bottom-bar::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, #ff2e4d 0%, #da074a 100%);
+        }
+
+        .sticky-bottom-bar.is-visible {
+            transform: translateY(0) !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+            pointer-events: auto !important;
+        }
+
+        .sticky-bottom-inner {
+            max-width: 1140px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+        }
+
+        .sticky-product-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 0;
+        }
+
+        .sticky-product-thumb {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+            border-radius: 10px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 4px;
+            flex-shrink: 0;
+        }
+
+        .sticky-product-meta {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.25;
+        }
+
+        .sticky-product-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: #111827;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .sticky-product-sub {
+            font-size: 12px;
+            font-weight: 600;
+            color: #4b5563;
+            margin-top: 3px;
+        }
+
+        .sticky-product-sub .star-mark {
+            color: #f59e0b;
+            letter-spacing: 0.5px;
+        }
+
+        .sticky-cta-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(180deg, #ff2e4d 0%, #da074a 100%) !important;
+            color: #ffffff !important;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 11px 22px;
+            border-radius: 999px;
+            text-decoration: none !important;
+            white-space: nowrap;
+            flex-shrink: 0;
+            box-shadow: 0 6px 16px rgba(218, 7, 74, 0.28);
+            transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+        }
+
+        .sticky-cta-btn:hover {
+            filter: brightness(1.04);
+            transform: translateY(-1px);
+            box-shadow: 0 8px 20px rgba(218, 7, 74, 0.36);
+        }
+
+        @media screen and (max-width: 768px) {
+            body {
+                padding-bottom: 88px;
+            }
+            .hidden-sm {
+                display: none;
+            }
+            .desktop-header {
+                display: none !important;
+            }
+            .mobile-header {
+                display: block !important;
+            }
+            h1.module-title {
+                font-size: 1.8rem !important;
+            }
+            #countdown {
+                padding: 5px;
+                margin-bottom: 10px;
+            }
+            #countdown span {
+                font-size: 14px;
+                margin-right: 6px;
+            }
+            .module.last-module {
+                margin-bottom: 0;
+            }
+            .sticky-bottom-bar {
+                padding: 9px 12px;
+            }
+            .sticky-product-thumb {
+                width: 42px;
+                height: 42px;
+                border-radius: 8px;
+            }
+            .sticky-product-title {
+                font-size: 13px;
+            }
+            .sticky-product-sub {
+                font-size: 11px;
+            }
+            .sticky-cta-btn {
+                font-size: 13px;
+                padding: 9px 16px;
+            }
+        }
+    </style>
+
+    <script>
+        window.addEventListener("error", function (event) {
+            if (event && event.message) {
+                console.warn("[已拦截脚本错误]:", event.message, event.filename || "", event.lineno || "");
+            }
+        });
+
+        window.addEventListener("unhandledrejection", function (event) {
+            console.warn("[已拦截 Promise 拒绝]:", event && event.reason ? event.reason : event);
+        });
+    </script>
+
+<!--Optional, send client hints to get accurate device data-->
+<meta http-equiv="delegate-ch" content="sec-ch-ua https://xuhyyi.mcgo2.com; sec-ch-ua-mobile https://xuhyyi.mcgo2.com; sec-ch-ua-arch https://xuhyyi.mcgo2.com; sec-ch-ua-model https://xuhyyi.mcgo2.com; sec-ch-ua-platform https://xuhyyi.mcgo2.com; sec-ch-ua-platform-version https://xuhyyi.mcgo2.com; sec-ch-ua-bitness https://xuhyyi.mcgo2.com; sec-ch-ua-full-version-list https://xuhyyi.mcgo2.com; sec-ch-ua-full-version https://xuhyyi.mcgo2.com" />
+
+<!-- MaxConv Tracking Script Base Code-->
+<script>!function(w,d,o,n,c){w[o]=w[o]||function(){(w[o].q=w[o].q||[]).push(arguments)};var s=d.createElement(n),t=d.getElementsByTagName(n)[0];s.async=!0;s.defer=!0;s.src="//xuhyyi.mcgo2.com/t/t.js";t.parentNode.insertBefore(s,t);}(window,document,"maxconv","script");</script>
+<noscript><link rel="stylesheet" href="//xuhyyi.mcgo2.com/t/t.css?mc_ns=1" /></noscript>
+<!-- End MaxConv Tracking Script Base Code-->
+
+</head>
+
+<body class="default t-dark aluminum show-homepage new-home loaded">
+
+    <div class="page-wrapper">
+        <div class="header-modules">
+            <header class="m-menu module flexible-dropdown-inited">
+                <div class="m-menu-wrapper">
+                    <div class="row m-menu-row">
+                        <nav class="m-menu-global-navigation">
+                            <ul class="m-menu-global-list-navigation inline-list">
+                                <li class="primary-item">
+                                    <div class="m-menu-global-section">
+                                        <a class="light white m-menu-item m-menu-url-link" href="https://xuhyyi.mcgo2.com/click" target="_blank">Programm</a>
+                                    </div>
+                                </li>
+                                <li class="primary-item">
+                                    <div class="m-menu-global-section">
+                                        <a class="light white m-menu-item m-menu-url-link" href="https://xuhyyi.mcgo2.com/click" target="_blank">live</a>
+                                    </div>
+                                </li>
+                                <li class="primary-item">
+                                    <div class="m-menu-global-section">
+                                        <a class="light white m-menu-item m-menu-url-link" href="https://xuhyyi.mcgo2.com/click" target="_blank">News</a>
+                                    </div>
+                                </li>
+                                <li class="primary-item">
+                                    <div class="m-menu-global-section">
+                                        <a class="light white m-menu-item m-menu-account-link" href="https://xuhyyi.mcgo2.com/click" target="_blank">account</a>
+                                    </div>
+                                </li>
+                                <li class="primary-item-more">
+                                    <div class="m-menu-global-section">
+                                        <a class="light white m-menu-global-link" href="https://xuhyyi.mcgo2.com/click" target="_blank">Mehr</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </nav>
+                        <div class="m-menu-global-navigation-search-icon">
+                            <a class="m-menu-search-link" href="https://xuhyyi.mcgo2.com/click" target="_blank">
+                                <span class="abc-icon-magnify-glass icon"></span>
+                                <span class="search-cta">Suche</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+        </div>
+
+        <main class="content region shows-theme">
+            <div class="background-image">
+                <picture class="background fluid-img lazyloaded">
+                    <img src="static/hoel.jpg" class="desktop-header fluid-img lazyloaded" alt="">
+                    <img src="static/mobile-header.jpg" class="mobile-header fluid-img lazyloaded" alt="">
+                </picture>
+            </div>
+            <div class="modules">
+                <section class="m-show-logo">
+                    <div class="showlogo-wrapper">
+                        <h1 class="h1-showlogo text-center">
+                            <a href="https://xuhyyi.mcgo2.com/click" target="_blank"></a>
+                        </h1>
+                    </div>
+                    <div class="medium-12 m-freetext show-homepage-pluto" style="display:block;padding-left:15px; padding-right:15px;">
+                        <div class="vertical-center m-freetext-wrapper m-text-wrapper"></div>
+                    </div>
+                </section>
+
+                <section style="margin-top:10rem;" class="module tile-grid module-row row tile-strip featured m-tilegroup-around-abc last-module slider-with-fade-sides new-home">
+                    <div class="columns">
+                        <ul class="hidden-sm tiles small-block-grid-1 medium-block-grid-3 large-block-grid-3 xlarge-block-grid-3 slider-strip row nogutter slider-loaded line-clamp">
+                            <li class="tile tile-content-overlay tile-content-overlay-episode tile-content-featured new-home video-tile locked">
+                                <section class="tile-thumbnail">
+                                    <picture class="background fluid-img lazyloaded">
+                                        <img style="border-radius: 1rem" src="static/unc1.jpg" class="fluid-img lazyloaded" alt="">
+                                    </picture>
+                                </section>
+                                <section class="details">
+                                    <span class="description truncate" style="overflow-wrap: break-word;color: #da074a">
+                                        Sternekoch hilft: Christian Lohse kocht für die Löwen!
+                                    </span>
+                                </section>
+                            </li>
+                            <li class="tile tile-content-overlay tile-content-overlay-episode tile-content-featured new-home video-tile">
+                                <section class="tile-thumbnail">
+                                    <picture class="background fluid-img lazyloaded">
+                                        <img style="border-radius: 1rem" src="static/unc2.jpg" class="fluid-img lazyloaded" alt="">
+                                    </picture>
+                                </section>
+                                <section class="details">
+                                    <span class="description truncate" style="overflow-wrap: break-word;color: #da074a">
+                                        Die Höhle der Löwen: hier die neuste Folge kostenlos sehen
+                                    </span>
+                                </section>
+                            </li>
+                            <li class="tile tile-content-overlay tile-content-overlay-episode tile-content-featured new-home video-tile">
+                                <section class="tile-thumbnail">
+                                    <picture class="background fluid-img lazyloaded">
+                                        <img style="border-radius: 1rem" src="static/unc3.jpg" class="fluid-img lazyloaded" alt="">
+                                    </picture>
+                                </section>
+                                <section class="details">
+                                    <span class="description truncate" style="overflow-wrap: break-word;color: #da074a">
+                                        Löwen in der neuen Staffel: wer ist mit dabei?
+                                    </span>
+                                </section>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="module tile-grid module-row row tile-strip featured m-tilegroup-around-abc last-module slider-with-fade-sides new-home">
+                    <main style="color: black;" class="content region">
+                        <div class="modules">
+                            <article class="module m-blog_detail columns xlarge-8 on-news">
+                                <div class="columns">
+                                    <header>
+                                        <h1 style="font-size:2.5rem;line-height:1.3;color:black" class="module-title text1 light dark-grey"><strong>Der Wahnsinns-Deal:</strong> jeder in der Jury von „Die Höhle“ unterstützt dieses Produkt!</h1>
+                                        <span class="text5 subheader extra-light grey">
+                                            Ein Bericht von Ella Schmitz |
+                                            <span class="sDate">Sonntag, Mai 24, 2026</span>
+                                        </span>
+                                        <div class="m-sharebar active">
+                                            <div class="web shareButton"></div>
+                                        </div>
+                                    </header>
+                                </div>
+
+                                <div class="columns nogutter">
+                                    <section style="white-space: normal;" class="m-blog_detail-body copy-content description">
+                                        <p><img src="static/255.jpg" alt=""></p>
+                                        <p style="font-size:1rem; color: black;">
+                                            ( - Es war die beliebteste Folge der neuen Staffel von „Die Höhle der Löwen“ – die drei Schwestern Anna, Lena und Janina Martin konnten mit ihrem einzigartigen Produkt die gesamte Jury überzeugen.)
+                                        </p>
+                                        <div class="txt-und" style="line-height:1.6rem; padding:20px 0 0 0;">
+                                            <span style="display:inline-block; margin-bottom:20px; color:black;"><span style="font-size:40px;">N</span>och nie zuvor hat sich <strong>die gesamte Jury der „Höhle“</strong> unabhängig voneinander dazu entschlossen Millionen von Euros in ein einziges Produkt zu investieren.<br></span>
+                                            <span class="mt-20">Nachdem die Jury unglaubliche <a href="https://xuhyyi.mcgo2.com/click">25% an Anteilen der Firma der drei Schwestern gekauft hatte</a>, halfen sie den drei Schwestern persönlich ein re-branding und ein re-packing ihres Wunderproduktes vorzunehmen.<br></span>
+
+                                            <span class="mt-20">
+                                                Die Produkte der drei Schwestern sind großartig, jedoch hatten sie Probleme mit dem Marketing. Die drei Schwestern, die über Nacht berühmt wurden, haben ein Studium in der Ernährungswissenschaft sowie Sportmedizin hinter sich. <strong>Die Investoren erkannten sofort,&nbsp;dass es sich um ein großartiges Produkt handelt</strong> und die drei Schwestern "nur" Hilfe bei der Vermarktung benötigten.<br>
+                                                <img src="static/357_114512500.png" class="mw-100 align-center" alt=""><br>
+                                                Ihr Produkt priesen die drei Schwestern <a href="https://xuhyyi.mcgo2.com/click">als „größten Schritt in der Geschichte des Gewichtsabnehmens“</a>. Die Investoren waren zuerst skeptisch, jedoch konnten die drei Schwestern die Effektivität ihres Produkts mit wissenschaftlichen Studien belegen.
+                                            </span>
+
+                                            <span class="mt-20">
+                                                <i class="img-caption">
+                                                    Auch auf den sozialen Medien Instagram und Tiktok sind die "Wunderkapseln" beliebt. Tausende Videos gibt es dort bereits über das Produkt.
+                                                </i>
+                                                <a href="https://xuhyyi.mcgo2.com/click"><img src="static/357_114512501.png" class="mw-100 align-center" alt=""></a>
+                                            </span>
+
+                                            <span class="mt-20">
+                                                <i>„Wir waren geschockt. <strong>Wir hatten eigentlich nur damit gerechnet ein paar Tipps zur Vermarktung zu bekommen.</strong> Wir waren uns nicht mal sicher, ob wir überhaupt einen einzigen Investor für uns gewinnen könnten.“, sagte Janina in der Folge.</i>
+                                            </span>
+
+                                            <span class="mt-20">
+                                                Nach ganzen 5 Angeboten der einzelnen Investoren waren die drei Schwestern sichtlich geschockt.<br>
+                                            </span>
+
+                                            <span class="mt-20">
+                                                <i>„Es fühlte sich nicht echt an. Vor uns saßen die erfolgreichsten Unternehmer Deutschlands. Und diese wollten unbedingt ein Teil von unserem Projekt sein. Ich glaube wir haben unser Produkt die ganze Zeit unterschätzt. Es war unglaublich und sehr emotional für uns!“ erklärt Anna.</i>
+                                            </span>
+
+                                            <span class="mt-20">
+                                                Die drei Schwestern sind die ersten Teilnehmer in der langen Laufzeit der Show, die Standing Ovations und <strong>Investitionen von allen Jury-Mitgliedern erhielten</strong>. Das Leben der beiden hat sich über Nacht schlagartig geändert.
+                                            </span>
+
+                                            <a href="https://xuhyyi.mcgo2.com/click"><img src="static/357_114512502.png" alt=""></a>
+                                            <i class="img-caption">Seit dem diese unglaubliche Folge aufgezeichnet wurde sind die drei Schwestern hart am Arbeiten und nutzen die Tipps ihrer Investoren.</i>
+
+                                            <span class="mt-20"><br>
+                                                Klinische Versuche von den <a href="https://xuhyyi.mcgo2.com/click">MedicGLP</a> Kapseln haben beweisen können, <strong>dass Testpersonen die dieses Produkt nutzen ihren Fettanteil drastisch reduzieren konnten</strong> und das dies auch, bei weiterer Nutzung, so bleibt.<br><br>
+
+                                                <span class="mt-20">
+                                                    <a href="https://xuhyyi.mcgo2.com/click"><img src="static/max4.jpg" alt=""></a>
+                                                    <i class="img-caption">
+                                                        Klinische Studien mit insgesamt 1800 Teilnehmern, die die Wirkung von dem Produkt beweisen, konnnten die Löwen letztendlich überzeugen.
+                                                    </i>
+                                                </span>
+
+                                                <span class="mt-20">
+                                                    In einer kürzlich durchgeführten klinischen Studie mit über 500 Teilnehmern zeigte sich, dass diejenigen, die regelmäßig <a href="https://xuhyyi.mcgo2.com/click">MedicGLP</a> einnahmen, im Durchschnitt 7,5 Kilogramm mehr Gewicht pro Monat verloren als die Teilnehmer in der Kontrollgruppe.<br><br>
+                                                    Auch in Dänemark haben die Studien zu <a href="https://xuhyyi.mcgo2.com/click">MedicGLP</a> großes Interesse geweckt. Die Ergebnisse waren ähnlich beeindruckend, da viele der 1300 Teilnehmer erhebliche Gewichtsabnahmen verzeichneten, die eindeutig auf die Einnahme der <a href="https://xuhyyi.mcgo2.com/click">MedicGLP</a> zurückzuführen waren. Die dänischen Studien ergaben eine durchschnittliche <strong><a href="https://xuhyyi.mcgo2.com/click">Gewichtsreduktion von etwa 8,3 Kilogramm pro Monat</a></strong> bei denjenigen, die MedicGLP regelmäßig eingenommen haben.
+                                                </span>
+                                                Trotz der guten Erfahrungen und vielen Verkäufe des Produkts standen die Löwen den Drei Schwestern skeptisch gegenüber. Doch nachdem die drei Schwestern die klinischen Studien vorstellten, wurde auch der letzte Löwe überzeugt.
+                                                <a href="https://xuhyyi.mcgo2.com/click"><img src="static/357_114512503.png" alt=""><br><br></a>
+                                            </span>
+                                        </div>
+
+                                        <h3>Damit konnten die drei Schwestern die Investoren überzeugen</h3>
+                                        <a href="https://xuhyyi.mcgo2.com/click"><img src="static/357_114512504.png" alt=""></a>
+                                        <span style="display:inline-block; margin-bottom:20px; font-size:18px;">
+                                            <i class="img-caption">Die drei Schwestern haben ihre ganze Energie dafür aufgebracht eine Formel zu entwickeln. Die klinischen Studien konnten mit ihrer Wirksamkeit jeden Investor überzeugen.</i>
+                                        </span>
+                                        <p>
+                                            <span class="mt-20">Im Gegensatz zu vielen anderen Produkten die bereits in der Sendung vorgestellt wurden hat&nbsp;<a href="https://xuhyyi.mcgo2.com/click">MedicGLP</a> mehrere Testreihen durchlaufen in denen folgende Punkte festgestellt wurden:</span>
+                                        </p>
+                                        <ul>
+                                            <li><a href="https://xuhyyi.mcgo2.com/click">MedicGLP besteht aus speziellen Kapseln</a>, die zeitverzögert die Wirkstoffe an den Körper abgeben. So kann mit Einnahme von eins der Kapseln der Körper in einen 24-stündigen Fettverbrennungsmodus gesetzt werden</li>
+                                            <li>Der Wirkstoff von <a href="https://xuhyyi.mcgo2.com/click">MedicGLP</a>&nbsp;wird durch die spezielle Formel von der Magenschleimhaut sofort&nbsp;aufgenommen</li>
+                                            <li>das Präparat reguliert den Stoffwechsel des Körpers auf ein normales Niveau</li>
+                                            <li>reguliert den Blutzuckerspiegel auf ein optimales Level, sodass es dem Körper schwerer fällt Fett in Zellen einzulagern</li>
+                                            <li>vermeidet Heisshunger, sodass die Kalorienzufuhr verringert wird</li>
+                                        </ul>
+
+                                        <h2>Die drei Schwestern konnten sogar eine ganze Reihe Promis für sich gewinnen</h2>
+                                        <img src="static/357_114512516.png" alt="">
+
+                                        <div class="img-caption">
+                                            <p><i>"Vor einiger Zeit war ich an einem Punkt, an dem ich mich einfach nicht mehr wohlgefühlt habe. Ich war ständig müde, unzufrieden mit meinem Spiegelbild und hatte das Gefühl, dass keine Diät wirklich langfristig funktioniert. Ich habe vieles ausprobiert – weniger essen, mehr Sport, verschiedene Programme – aber nach kurzer Zeit war ich wieder dort, wo ich angefangen hatte.</i></p>
+                                            <p><i>Dann bin ich auf <a href="https://xuhyyi.mcgo2.com/click">MedicGLP</a> aufmerksam geworden. Ehrlich gesagt war ich zuerst ziemlich skeptisch. Ich hatte schon zu viele große Versprechen gehört und wollte mich nicht noch einmal enttäuschen lassen. Trotzdem habe ich beschlossen,&nbsp;<a href="https://xuhyyi.mcgo2.com/click" style="background: rgb(255, 255, 255); font-size: 16.6px;">MedicGLP</a>&nbsp;selbst auszuprobieren und es konsequent in meinen Alltag zu integrieren.</i></p>
+                                            <p><i>Nach und nach habe ich gemerkt, dass sich etwas verändert. Es fiel mir leichter, mein Essverhalten unter Kontrolle zu halten, ich musste nicht mehr ständig ans Essen denken und konnte meinen Alltag viel entspannter genießen. Genau das hat mir geholfen, endlich dranzubleiben, ohne das Gefühl zu haben, auf alles verzichten zu müssen.</i></p>
+                                            <p><i>Mit jeder Woche wurde ich motivierter. Insgesamt habe ich über 20 Kilogramm abgenommen. Die Veränderungen im Spiegel wurden immer deutlicher und auch meine Kleidung saß plötzlich ganz anders. Zum ersten Mal seit Langem hatte ich das Gefühl, auf dem richtigen Weg zu sein.</i></p>
+                                            <p><i>Heute gehört&nbsp;<a href="https://xuhyyi.mcgo2.com/click" style="background: rgb(255, 255, 255); font-size: 16.6px;">MedicGLP</a>&nbsp;einfach zu meiner täglichen Routine. Rückblickend bin ich froh, dass ich ihm eine Chance gegeben habe. Für mich war es der entscheidende Schritt, endlich etwas zu finden, das sich dauerhaft in meinen Alltag einfügt und mir geholfen hat, mein Ziel konsequent zu verfolgen."&nbsp; - Sebastian Lege</i></p>
+                                        </div>
+
+                                        <img src="static/f7.jpg" alt="">
+                                        <p><i class="img-caption">"Ich war Teilnehmerin bei der ersten Studie zu <a href="https://xuhyyi.mcgo2.com/click">MedicGLP</a>. Mein Arzt hat mich für die Testreihe angemeldet, da mein Übergewicht lebensbedrohlich war. Ich habe 44 Kilo in der Studie mit&nbsp;<a href="https://xuhyyi.mcgo2.com/click" style="font-size: 16.6px; font-family: inherit;">MedicGLP&nbsp;</a>abgenommen. Ohne Sport und ohne Ernährung. Ich habe dadurch zwar schlaffe Haut am Bauch, weil ich so viel abgenommen habe, aber diese werde ich mir wegmachen lassen. Ich habe sehr gute Erfahrungen mit&nbsp;<a href="https://xuhyyi.mcgo2.com/click" style="font-size: 16.6px; font-family: inherit;">MedicGLP</a>&nbsp;gemacht und hatte keine nennenswerten Nebenwirkungen." -&nbsp;Thomas Drechsel</i></p>
+
+                                        <img src="static/357_230.png" class="mw-100 align-center" alt="">
+                                        <p><i class="img-caption">„Ich habe einen sehr hektischen Zeitplan und dadurch nicht viel Zeit für Sport. Genau deshalb liebe ich diese Kapseln! Nur ein paar Minuten am Morgen und am Abend reichen bei mir aus!“ - Frank Rosin<br><br></i></p>
+
+                                        <h2>Gib dir selbst die Promi Behandlung</h2>
+                                        <p><strong><span class="mt-20"><a href="https://xuhyyi.mcgo2.com/click" style="text-decoration: underline;">MedicGLP</a> gibt es derzeit nur Online zu kaufen. Die drei Schwestern arbeiten gerade an einer Apothekenzulassung für Deutschland.</span></strong></p>
+                                        <p><span class="mt-20">Das Produkt ist schwierig in der Herstellung und die Nachfrage ist derzeit höher als die Produktion. <i>"Es ist wichtig für uns keine Kompromisse bei der Qualität zu machen"</i>, so Andreas. <i>"Aber durch die Löwen haben wir unsere Produktionskapazitäten stark ausbauen können, <a href="https://xuhyyi.mcgo2.com/click" style="text-decoration: underline;">sodass wir alle Kundinnen und Kunden sofort beliefern können</a>. Das fühlt sich sehr großartig an und jeder ist zufrieden."</i></span></p>
+                                        <p><i><span class="mt-20">MedicGLP war seit der Ausstrahlung im <span class="sMonth">Mai</span> bereits ausverkauft. Als nächstes Ziel für 2025 haben sich die drei Schwestern mit den Löwen den amerikanischen Markt vorgenommen.</span></i></p>
+                                    </section>
+                                </div>
+                            </article>
+
+                            <section class="module tile-grid m-tilegroup columns xlarge-4 tile-strip right-rail m-related-blogs tiles-counter tiles-counter-3">
+                                <div class="columns">
+                                    <div>
+                                        <br>
+                                        <h5>LESER-RESULTATE</h5>
+                                        <hr>
+                                        <a href="https://xuhyyi.mcgo2.com/click" target="_blank"><img class="img-responsive" src="static/ba4.jpg" width="100%" alt=""></a>
+                                        <p style="white-space:normal; margin-bottom:10px; color: black; padding-top:10px;">
+                                            Maria S., 52 Jahre, uns diese beiden Fotos zugesendet. Wahnsinn!<br><br><i>"MedicGLP&nbsp;ist das einzige Produkt was für mich funktioniert hat. Alle anderen Tabletten oder Pulver haben nicht richtig geholfen. Ich passe nach 2,5 Monaten mit MedicGLP nicht mehr in meine alte Jogginghose!"</i>
+                                        </p>
+                                        <br>
+
+                                        <h5>LESER-RESULTATE</h5>
+                                        <hr>
+                                        <a href="https://xuhyyi.mcgo2.com/click" target="_blank"><img class="img-responsive" src="static/right2.jpg" width="100%" alt=""></a>
+                                        <p style="white-space:normal; margin-bottom:10px; color: black; padding-top:10px;">
+                                            Jeannette G., 32 Jahre alt hat uns diese Fotos zugeschickt.<br><br><i>„Auch mit Sport habe ich nie richtig abgenommen. Ich habe <a href="https://xuhyyi.mcgo2.com/click" target="_blank" style="text-decoration: underline; color: #da074a">MedicGLP für einen Monat</a> ausprobiert da meine Freundin eins Stück bestellt hatte und ich bin begeistert. Ich hätte es mir nie selber bestellt weil ich von solchen Mitteln nichts halte. Aber die Spezial-Kapsel haben wirklich einen Unterschied bei mir gemacht.“</i>
+                                        </p>
+                                        <br>
+
+                                        <h5>LESER-RESULTATE</h5>
+                                        <hr>
+                                        <a href="https://xuhyyi.mcgo2.com/click" target="_blank"><img class="img-responsive" src="static/right3.jpg" width="100%" alt=""></a>
+                                        <p style="white-space:normal; margin-bottom:10px; color: black; padding-top:10px;">
+                                            Jutta K. muss neue Klamotten kaufen, da ihr ihre alten nicht mehr passen.<br><br><i>„Zum ersten Mal seit langem fühle ich mich in meiner Haut wohl. Ich habe MedicGLP für 9 Wochen angewendet und habe mich total verändert. Ich finde den Geschmack nicht toll, aber solange es hilft kann ich damit leben."</i>
+                                        </p>
+                                        <br>
+
+                                        <h5>LESER-RESULTATE</h5>
+                                        <hr>
+                                        <a href="https://xuhyyi.mcgo2.com/click" target="_blank"><img class="img-responsive" src="static/right4.jpg" width="100%" alt=""></a>
+                                        <p style="white-space:normal; margin-bottom:10px; color: black; padding-top:10px;">
+                                            Melanie E. hat sich monatelang im Fitnessstudio gequält:<br><br><i>"Nach 9 Monaten Fitnessstudio und strikter Diät habe ich aufgegeben, da mir die seelische Belastung zu hoch war. <a href="https://xuhyyi.mcgo2.com/click" target="_blank" style="font-style: italic; text-decoration: underline;">Meine Trainerin empfahl mir die</a>&nbsp;MedicGLP&nbsp;damit ich mit meinen Heisshungerattacken klar komme und es hat wirklich geholfen. Ich kann diese Kapsel nur weiter empfehlen."</i>
+                                        </p>
+                                        <br>
+
+                                        <h5>LESER-RESULTATE</h5>
+                                        <hr>
+                                        <a href="https://xuhyyi.mcgo2.com/click" target="_blank"><img class="img-responsive" src="static/right5.jpg" width="100%" alt=""></a>
+                                        <p style="white-space:normal; margin-bottom:10px; color: black; padding-top:10px;">
+                                            Sophia Thiel sieht einfach 10 Jahre jünger aus:<br><br><i>"Ich habe einen stressigen Job und keine Zeit für Fitnessstudio. Nachdem ich MedicGLP im Fernsehen gesehen habe, habe ich mir sie bestellt und bin begeistert. Ohne meinen Lebensstil zu ändern habe ich 12 Kilo in 2 Monaten abgenommen. Das war vorher nicht möglich, egal mit was ich es probiert habe."</i>
+                                        </p>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </main>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <section class="module tile-grid module module-row row m-tilegroup-around-abc new-home tiles-counter tiles-counter-1">
+        <div style="text-align: center;">
+            <span style="color:red;padding:5px; font-size:1.3rem;">WICHTIG: Durch klinische Tests wurde bewiesen, dass Du dieses Produkt TÄGLICH benutzen MUSST, um ähnliche Resultate zu erhalten.</span>
+        </div>
+        <div class="columns">
+            <ul class="tiles small-block-grid-1 medium-block-grid-3 large-block-grid-3 xlarge-block-grid-3 slider-strip row nogutter">
+                <li class="mk-tile tile full" style="background:#da074a; border: 10px solid #6f1632; margin-top:2rem;">
+                    <section class="module marketing full-width" style="height:auto;">
+                        <div class="mk-wrapper" style="padding-top:2rem;">
+                            <div class="mk-pic">
+                                <a href="https://xuhyyi.mcgo2.com/click" target="_blank"><img class="img-responsive repImg" width="172" src="static/357_11112344545.png" style="margin-bottom: 1.5rem;" height="153" alt=""></a>
+                                <img src="static/image_1_.png" width="100%" alt="">
+                            </div>
+                            <div class="mk-description" style="margin-top:0px; overflow:hidden;max-width:100%;">
+                                <span style="color: white; font-weight:300;font-size: 1.5rem;"><span style="color:white;">Die Sonderaktion läuft bald aus!</span><br>Derzeit gibt es die&nbsp;MedicGLP zu einem speziellen "Löwen-Preis"!</span>
+                                <br>
+                                <span>Die Stückzahlen sind begrenzt. Klicken unten auf den Link um mehr zu erfahren:</span>
+                                <div style="margin:1rem 0;">
+                                    <a href="https://xuhyyi.mcgo2.com/click" target="_blank" class="new-action-button">
+                                        Sonderangebot von MedicGLP anzeigen<br>&gt; &gt; &gt;
+                                    </a>
+                                </div>
+                                <strong style="font-size: 22px;">Verbleibende Zeit:</strong>
+                                <div id="countdown"><span>01 Stunden</span> <span>42 Minuten</span> <span>23 Sekunden</span></div>
+                            </div>
+                        </div>
+                    </section>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="module tile-grid module-row row tile-strip featured m-tilegroup-around-abc last-module slider-with-fade-sides new-home new-cast">
+        <div class="columns with-right-button">
+            <h2 class="module-title text2">DIE JURY</h2>
+            <span class="see-all right-button">
+                <a style="color: black;" href="https://xuhyyi.mcgo2.com/click" target="_blank">Alle Anzeigen</a>
+            </span>
+        </div>
+        <div class="columns">
+            <div class="tiles small-block-grid-2 medium-block-grid-4 large-block-grid-5 xlarge-block-grid-5 slider-strip row nogutter enabled slider-loaded slick-initialized slick-slider line-clamp">
+                <div aria-live="polite" class="slick-list draggable" style="overflow: auto; overflow-y: hidden;" tabindex="0">
+                    <ul class="slick-track" style="opacity: 1; width: 1300px; transform: translate3d(0px, 0px, 0px); list-style: none; margin: 0; padding: 0;">
+                        <li class="tile tile-content-overlay new-home new-cast slick-slide slick-active">
+                            <div class="image-cropper">
+                                <a href="https://xuhyyi.mcgo2.com/click" target="_blank" class="background-link aspect-ratio-buffer bg-gradient aspect-16x9">
+                                    <picture class="background fluid-img lazyloaded">
+                                        <img src="static/head1.png" class="m-slideshow-background fluid-img lazyloaded" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <section class="details">
+                                <a style="color: black;" href="https://xuhyyi.mcgo2.com/click" target="_blank" class="details-link">
+                                    <span style="color: black;" class="text3 title">Ralf Dümmel</span>
+                                </a>
+                                <span class="text5 title">Löwe</span>
+                            </section>
+                        </li>
+                        <li class="tile tile-content-overlay new-home new-cast slick-slide slick-active">
+                            <div class="image-cropper">
+                                <a href="https://xuhyyi.mcgo2.com/click" target="_blank" class="background-link aspect-ratio-buffer bg-gradient aspect-16x9">
+                                    <picture class="background fluid-img lazyloaded">
+                                        <img src="static/head2.png" class="m-slideshow-background fluid-img lazyloaded" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <section class="details">
+                                <a style="color: black;" href="https://xuhyyi.mcgo2.com/click" target="_blank" class="details-link">
+                                    <span style="color: black;" class="text3 title">Judith williams</span>
+                                </a>
+                                <span class="text5 title">Löwin</span>
+                            </section>
+                        </li>
+                        <li class="tile tile-content-overlay new-home new-cast slick-slide slick-active">
+                            <div class="image-cropper">
+                                <a href="https://xuhyyi.mcgo2.com/click" target="_blank" class="background-link aspect-ratio-buffer bg-gradient aspect-16x9">
+                                    <picture class="background fluid-img lazyloaded">
+                                        <img src="static/head3.png" class="m-slideshow-background fluid-img lazyloaded" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <section class="details">
+                                <a style="color: black;" href="https://xuhyyi.mcgo2.com/click" target="_blank" class="details-link">
+                                    <span style="color: black;" class="text3 title">Carsten Maschmeyer</span>
+                                </a>
+                                <span class="text5 title">Löwe</span>
+                            </section>
+                        </li>
+                        <li class="tile tile-content-overlay new-home new-cast slick-slide slick-active">
+                            <div class="image-cropper">
+                                <a href="https://xuhyyi.mcgo2.com/click" target="_blank" class="background-link aspect-ratio-buffer bg-gradient aspect-16x9">
+                                    <picture class="background fluid-img lazyloaded">
+                                        <img src="static/head4.png" class="m-slideshow-background fluid-img lazyloaded" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <section class="details">
+                                <a style="color: black;" href="https://xuhyyi.mcgo2.com/click" target="_blank" class="details-link">
+                                    <span style="color: black;" class="text3 title">Dagmar Wöhrl</span>
+                                </a>
+                                <span class="text5 title">Löwin</span>
+                            </section>
+                        </li>
+                        <li class="tile tile-content-overlay new-home new-cast slick-slide slick-active">
+                            <div class="image-cropper">
+                                <a href="https://xuhyyi.mcgo2.com/click" target="_blank" class="background-link aspect-ratio-buffer bg-gradient aspect-16x9">
+                                    <picture class="background fluid-img lazyloaded">
+                                        <img src="static/head5.png" class="m-slideshow-background fluid-img lazyloaded" alt="">
+                                    </picture>
+                                </a>
+                            </div>
+                            <section class="details">
+                                <a style="color: black;" href="https://xuhyyi.mcgo2.com/click" target="_blank" class="details-link">
+                                    <span style="color: black;" class="text3 title">Nils Glagau</span>
+                                </a>
+                                <span class="text5 title">Löwe</span>
+                            </section>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="row" style="background: white; margin-top: 15px; border-radius: .75rem; padding:5px; margin-bottom:15px;">
+        <div id="facebook-comments">
+            <div class="facebook-comments-top"><strong>13 Kommentare</strong><a href="https://xuhyyi.mcgo2.com/click" target="_top">Kommentar hinzufügen</a></div>
+            <div class="neos-contentcollection">
+                <div class="facebook-comment">
+                    <div class="facebook-comment-image"><img style="width: 50px; height: 50px;" src="static/368.jpg" alt=""></div>
+                    <div class="facebook-comment-post"><span class="facebook-comment-author">Anna Schneider</span>
+                        <p class="mt-2">Ich nehme diese Fettverbrenner jetzt seit 3 Wochen und ich habe ernsthaft 9,1 kg verloren! Die Schmecken zwar echt nicht gut aber dafür helfen sie wenigstens.</p>
+                        <p class="facebook-comment-bottom">Antwort · <i class="thumbs-up"></i> 5 · Gefällt mir · Beitrag folgen · <span class="text-muted">09.07.2026</span></p>
+                    </div>
+                    <div class="neos-contentcollection"></div>
+                </div>
+                <div class="facebook-comment">
+                    <div class="facebook-comment-image"><img style="width: 50px; height: 50px;" src="static/407.jpg" alt=""></div>
+                    <div class="facebook-comment-post"><span class="facebook-comment-author">Michael Roth</span>
+                        <p class="mt-2">Da kann man ja nur neidisch werden. Ich glaube ich werde auch einmal damit anfangen! :)</p>
+                        <p class="facebook-comment-bottom">Antwort · <i class="thumbs-up"></i> 4 · Gefällt mir · Beitrag folgen · <span class="text-muted">19.07.2026</span></p>
+                    </div>
+                    <div class="neos-contentcollection">
+                        <div class="facebook-comment">
+                            <div class="facebook-comment-image"><img style="width: 50px; height: 50px;" src="static/396.jpg" alt=""></div>
+                            <div class="facebook-comment-post"><span class="facebook-comment-author">Markus Schröder</span>
+                                <p class="mt-2">Wollen wir es zusammen probieren?</p>
+                                <p class="facebook-comment-bottom">Antwort · <i class="thumbs-up"></i> 3 · Gefällt mir · Beitrag folgen · <span class="text-muted">22.07.2026</span></p>
+                            </div>
+                            <div class="neos-contentcollection"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="facebook-comment">
+                    <div class="facebook-comment-image"><img style="width: 50px; height: 50px;" src="static/397.jpg" alt=""></div>
+                    <div class="facebook-comment-post"><span class="facebook-comment-author">Martin Krätscher</span>
+                        <p class="mt-2">Die beiden hätte ich direkt geheiratet hahah</p>
+                        <p class="facebook-comment-bottom">Antwort · <i class="thumbs-up"></i> 1 · Gefällt mir · Beitrag folgen · <span class="text-muted">27.06.2026</span></p>
+                    </div>
+                    <div class="neos-contentcollection">
+                        <div class="facebook-comment">
+                            <div class="facebook-comment-image"><img style="width: 50px; height: 50px;" src="static/59.jpg" alt=""></div>
+                            <div class="facebook-comment-post"><span class="facebook-comment-author">Sabine Wiegand</span>
+                                <p class="mt-2">Wegen der Kohle oder wegen dem Aussehen?!! 😉</p>
+                                <p class="facebook-comment-bottom">Antwort · <i class="thumbs-up"></i> 7 · Gefällt mir · Beitrag folgen · <span class="text-muted">24.06.2026</span></p>
+                            </div>
+                            <div class="neos-contentcollection"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="facebook-comment">
+                    <div class="facebook-comment-image"><img style="width: 50px; height: 50px;" src="static/379.jpg" alt=""></div>
+                    <div class="facebook-comment-post"><span class="facebook-comment-author">Johanna Wolf</span>
+                        <p class="mt-2">Ich habe das auch gemacht am Anfang des Jahres ales es noch anders hies und die alte Verpackung hatte. Super einfach und funktioniert wirklich gut.</p>
+                        <p class="facebook-comment-bottom">Antwort · <i class="thumbs-up"></i> 6 · Gefällt mir · Beitrag folgen · <span class="text-muted">15.07.2026</span></p>
+                    </div>
+                    <div class="neos-contentcollection"></div>
+                </div>
+                <div class="facebook-comment">
+                    <div class="facebook-comment-image"><img style="width: 50px; height: 50px;" src="static/399.jpg" alt=""></div>
+                    <div class="facebook-comment-post"><span class="facebook-comment-author">Sarah Braun</span>
+                        <p class="mt-2">Echt super meine lieben!</p>
+                        <p class="facebook-comment-bottom">Antwort · <i class="thumbs-up"></i> 4 · Gefällt mir · Beitrag folgen · <span class="text-muted">16.07.2026</span></p>
+                    </div>
+                    <div class="neos-contentcollection"></div>
+                </div>
+                <div class="facebook-comment">
+                    <div class="facebook-comment-image"><img style="width: 50px; height: 50px;" src="static/334.jpg" alt=""></div>
+                    <div class="facebook-comment-post"><span class="facebook-comment-author">Marie Richter</span>
+                        <p class="mt-2">Ich hab das von einer Freundin empfohlen bekommen und bin super zufrieden mit der Kur.estellt :P Ganz ohne Eigennutzen natürlich ;)</p>
+                        <p class="facebook-comment-bottom">Antwort · <i class="thumbs-up"></i> 8 · Gefällt mir · Beitrag folgen · <span class="text-muted">10.07.2026</span></p>
+                    </div>
+                    <div class="neos-contentcollection"></div>
+                </div>
+                <div class="facebook-comment">
+                    <div class="facebook-comment-image"><img style="width: 50px; height: 50px;" src="static/1.png" alt=""></div>
+                    <div class="facebook-comment-post"><span class="facebook-comment-author">Lisa Krüger</span>
+                        <p class="mt-2">Habe die Sendung gesehen. War echt ein klasse Pitch und gute Präsentation! Frauenpower! 😎</p>
+                        <p class="facebook-comment-bottom">Antwort · <i class="thumbs-up"></i> 10 · Gefällt mir · Beitrag folgen · <span class="text-muted">26.06.2026</span></p>
+                    </div>
+                    <div class="neos-contentcollection"></div>
+                </div>
+                <div class="facebook-comment">
+                    <div class="facebook-comment-image"><img style="width: 50px; height: 50px;" src="static/2.png" alt=""></div>
+                    <div class="facebook-comment-post"><span class="facebook-comment-author">Katharina Schulz</span>
+                        <p class="mt-2">wirklich nette mädels, super sympathisch! gratulation an den gelungen auftritt und die firma.</p>
+                        <p class="facebook-comment-bottom">Antwort · <i class="thumbs-up"></i> 2 · Gefällt mir · Beitrag folgen · <span class="text-muted">25.06.2026</span></p>
+                    </div>
+                    <div class="neos-contentcollection"></div>
+                </div>
+                <div class="facebook-comment">
+                    <div class="facebook-comment-image"><img style="width: 50px; height: 50px;" src="static/3.png" alt=""></div>
+                    <div class="facebook-comment-post"><span class="facebook-comment-author">Hannah Weber</span>
+                        <p class="mt-2">habe mir nach der sendung eine packung bestellt. geschmacklich etwas gewöhnungsbedürftig aber ich kann bestätigen das man weniger hunger hat nach der einnahme. mal sehen wie es weiter geht weil ich es erst seit 4 tagen nehme aber bis jetzt alles GUT</p>
+                        <p class="facebook-comment-bottom">Antwort · <i class="thumbs-up"></i> 12 · Gefällt mir · Beitrag folgen · <span class="text-muted">07.07.2026</span></p>
+                    </div>
+                    <div class="neos-contentcollection"></div>
+                </div>
+                <div class="facebook-comment">
+                    <div class="facebook-comment-image"><img style="width: 50px; height: 50px;" src="static/4.png" alt=""></div>
+                    <div class="facebook-comment-post"><span class="facebook-comment-author">Julia Hoffmann</span>
+                        <p class="mt-2">Fazit nach den ersten 2 Wochen: funktioniert. 🥰 &nbsp;Habe aber auch nichts anderes erwartet. Die Mädels wissen einfach wie es läuft.</p>
+                        <p class="facebook-comment-bottom">Antwort · <i class="thumbs-up"></i> 3 · Gefällt mir · Beitrag folgen · <span class="text-muted">22.07.2026</span></p>
+                    </div>
+                    <div class="neos-contentcollection"></div>
+                </div>
+                <div class="facebook-comment">
+                    <div class="facebook-comment-image"><img style="width: 50px; height: 50px;" src="static/5.png" alt=""></div>
+                    <div class="facebook-comment-post"><span class="facebook-comment-author">Sophie Fischer</span>
+                        <p class="mt-2">Schön, dass es deutschen Unternehmergeist noch gibt und man damit Erfolg haben kann! 👌🏾</p>
+                        <p class="facebook-comment-bottom">Antwort · <i class="thumbs-up"></i> 2 · Gefällt mir · Beitrag folgen · <span class="text-muted">19.07.2026</span></p>
+                    </div>
+                    <div class="neos-contentcollection"></div>
+                </div>
+            </div>
+            <a class="facebook-comments-footer" href="https://xuhyyi.mcgo2.com/click" target="_top"><i class="logo"></i> Soziales Plug-in von Facebook</a>
+        </div>
+    </div>
+
+    <div class="footer-modules">
+        <footer class="module m-footer">
+            <div class="row">
+                <section class="columns">
+                    <ul class="m-footer-links no-list-style">
+                        <li class="m-footer-link"><a class="extra-light grey lowercase" href="https://xuhyyi.mcgo2.com/click" target="_blank" title="company info">company info</a></li>
+                        <li class="m-footer-link"><a class="extra-light grey lowercase" href="https://xuhyyi.mcgo2.com/click" target="_blank" title="contact">contact</a></li>
+                        <li class="m-footer-link"><a class="extra-light grey lowercase" href="https://xuhyyi.mcgo2.com/click" target="_blank" title="interest-based ads">interest-based ads</a></li>
+                        <li class="m-footer-link"><a class="extra-light grey lowercase" href="https://xuhyyi.mcgo2.com/click" target="_blank" title="terms of use">terms of use</a></li>
+                        <li class="m-footer-link"><a class="extra-light grey lowercase" href="https://xuhyyi.mcgo2.com/click" target="_blank" title="privacy policy">privacy policy</a></li>
+                        <li class="m-footer-link"><a class="extra-light grey lowercase" href="https://xuhyyi.mcgo2.com/click" target="_blank" title="your california privacy rights">your california privacy rights</a></li>
+                        <li class="m-footer-link"><a class="extra-light grey lowercase" href="https://xuhyyi.mcgo2.com/click" target="_blank" title="children's online privacy policy">children's online privacy policy</a></li>
+                        <li class="m-footer-link"><a class="extra-light grey lowercase" href="https://xuhyyi.mcgo2.com/click" target="_blank" title="closed captioning">closed captioning</a></li>
+                        <li class="m-footer-link"><a class="extra-light grey lowercase" href="https://xuhyyi.mcgo2.com/click" target="_blank" title="about SHAPE site">about Keto site</a></li>
+                    </ul>
+                    <div class="m-footer-social-links">
+                        <a class="icon light-grey abc-icon-twitter" href="https://xuhyyi.mcgo2.com/click" target="_blank" title="Twitter"></a>
+                        <a class="icon light-grey abc-icon-facebook" href="https://xuhyyi.mcgo2.com/click" target="_blank" title="Facebook"></a>
+                        <a class="icon light-grey abc-icon-googleplus" href="https://xuhyyi.mcgo2.com/click" target="_blank" title="Google+"></a>
+                    </div>
+                </section>
+            </div>
+        </footer>
+    </div>
+
+    <!-- 底部固定悬浮按钮栏（滑动到中间位置后弹出） -->
+    <div id="stickyBottomBar" class="sticky-bottom-bar" role="region" aria-label="Sonderangebot">
+        <div class="sticky-bottom-inner">
+            <div class="sticky-product-info">
+                <img src="static/357_11112344545.png" alt="MedicGLP" class="sticky-product-thumb">
+                <div class="sticky-product-meta">
+                    <span class="sticky-product-title">MedicGLP Kapseln</span>
+                    <span class="sticky-product-sub"><span class="star-mark">★★★★★</span> 4.8 • Löwen-Sonderaktion</span>
+                </div>
+            </div>
+            <a href="https://xuhyyi.mcgo2.com/click" target="_blank" class="sticky-cta-btn">Angebot sichern &gt;&gt;</a>
+        </div>
+    </div>
+
+    <script src="static/jquery.countdown.min.js"></script>
+    <script type="text/javascript">
+        jQuery(function($) {
+            // 1. 滑动到页面约中间位置（45%）时弹出底部悬浮按钮
+            var $stickyBar = $('#stickyBottomBar');
+
+            function toggleStickyBar() {
+                var scrollTop = $(window).scrollTop();
+                var docHeight = $(document).height();
+                var winHeight = $(window).height();
+                var scrollableHeight = docHeight - winHeight;
+
+                if (scrollableHeight > 0 && (scrollTop / scrollableHeight) >= 0.45) {
+                    $stickyBar.addClass('is-visible');
+                } else {
+                    $stickyBar.removeClass('is-visible');
+                }
+            }
+
+            $(window).on('scroll resize', toggleStickyBar);
+            toggleStickyBar();
+
+            // 2. 倒计时逻辑
+            let date = new Date();
+            date.setDate(date.getDate() + 1);
+            let formattedDate = date.getFullYear() + '/' + (date.getMonth() + 1) + '/' + date.getDate();
+
+            if ($.fn && $.fn.countdown) {
+                $('#countdown').countdown(formattedDate, function(event) {
+                    $(this).html(event.strftime('<span>%H Stunden</span> <span>%M Minuten</span> <span>%S Sekunden</span>'));
+                });
+            }
+
+            // 3. 动态文章发布日期（当前日期回退 2 个月）
+            var dayNames = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
+            var monthNames = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+
+            var now = new Date();
+            now.setMonth(now.getMonth() - 2);
+
+            var dateString = dayNames[now.getDay()] + ", " + monthNames[now.getMonth()] + " " + now.getDate() + ", " + now.getFullYear();
+
+            $(".sDate").text(dateString);
+            $(".sMonth").text(monthNames[now.getMonth()]);
+
+            // 4. 评论区随机历史日期（过去 1-30 天内）
+            $(".text-muted").each(function() {
+                let randomDaysAgo = Math.floor(Math.random() * 30) + 1;
+                let commentDate = new Date();
+                commentDate.setDate(commentDate.getDate() - randomDaysAgo);
+
+                let day = String(commentDate.getDate()).padStart(2, "0");
+                let month = String(commentDate.getMonth() + 1).padStart(2, "0");
+                let year = commentDate.getFullYear();
+
+                $(this).text(day + "." + month + "." + year);
+            });
+        });
+    </script>
+
+</body>
+
+</html>
